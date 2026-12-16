@@ -38,9 +38,9 @@ NOTE: This project does not include the OpenVINO module itself, its source code 
 
 ```sh
     ./scripts/prepare-build.sh
-    ./build.sh x86_64 # For Intel based Macs
+    ./scripts/build.sh x86_64 # For Intel based Macs
 or 
-    ./build.sh arm64 # For Apple silicon based Macs
+    ./scripts/build.sh arm64 # For Apple silicon based Macs
 ```
 
 4. **Install the plugin:**
